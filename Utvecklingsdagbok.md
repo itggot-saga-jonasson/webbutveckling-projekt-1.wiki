@@ -1,4 +1,4 @@
-#20/9 - 2018
+# 20/9 - 2018
 
 Vad gick bra?
 Vi kom på vad vi ska göra ganska snabbt.
