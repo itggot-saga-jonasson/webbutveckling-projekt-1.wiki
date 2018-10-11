@@ -1,6 +1,6 @@
 # 11/10 -2018 
 
-###Vad gick bra?
+### Vad gick bra?
 Vi har börjat göra våra profiler om män/kvinnor och lagt till bilder i sidan.
 
 #### Vilka problem hade vi?
