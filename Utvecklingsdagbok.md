@@ -4,7 +4,7 @@
 Vi har börjat göra våra profiler om män/kvinnor och lagt till bilder i sidan.
 
 #### Vilka problem hade vi?
-Ett Litet problem var att vi råkade göra ett slarv fel och typ "överlappa divarna" i profilerna. Annars hade ett liten problem med att vi skulle ha en box runt våra siffror, men vi löste det ganska snabbt.
+Ett Litet problem var att vi råkade göra ett slarv fel och typ "överlappa divarna" i profilerna. Annars hade vi ett litet problem med att vi skulle ha en box runt våra siffror, men vi löste det ganska snabbt.
 
 #### Vad ska göras nästa gång?
 Nästa gång ska vi börja på våran Awards sida!
