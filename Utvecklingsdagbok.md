@@ -1,3 +1,15 @@
+# 18/10 -2018 
+
+### Vad gick bra?
+Vi har nästan gjort klart våran awards sida! Fått med bilder och börjat lägga till text.
+
+#### Vilka problem hade vi?
+Ett Litet problem var att våra bilder tog upp hela sidan, eftersom vi inte hade definierat storleken på dom.
+
+#### Vad ska göras nästa gång?
+Nästa gång blir det mest finslipning på sidan!
+
+
 # 11/10 -2018 
 
 ### Vad gick bra?
